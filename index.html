@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=GFS+Neohellenic:ital,wght@0,400;0,700;1,400;1,700&family=Google+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Kanchenjunga:wght@400;500;600;700&family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&family=Lora:ital,wght@0,400..700;1,400..700&family=Marmelad&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=SUSE:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Notch:wght@200..700&family=Yrsa:ital,wght@0,300..700;1,300..700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Aleo:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;500;600;700&family=Kanchenjunga:wght@400;500;600;700&display=swap"
     rel="stylesheet">
   <title>VenkataSRK Portfolio — Product Owner & Builder</title>
   <script type="text/javascript">
@@ -58,12 +58,12 @@
 </head>
 
 <body>
-  <a class="skip-link" href="#app">Skip to main content</a>
-  <nav class="nav" id="main-nav" aria-label="Primary navigation">
-    <div class="nav-inner">
+  <a class="skip-link fixed -top-16 left-4 z-[2000] bg-panel px-4 py-3 text-ink focus:top-2" href="#app">Skip to main content</a>
+  <nav class="nav relative z-[1000] h-[var(--nav-height)] overflow-visible font-heading" id="main-nav" aria-label="Primary navigation">
+    <div class="nav-inner mx-auto flex h-full max-w-[1200px] items-start justify-between px-6 max-[460px]:px-[14px]">
 
-      <div class="nav-left">
-        <a href="/" class="nav-logo">venkata<span>srk</span></a>
+      <div class="nav-left relative z-[1002] flex h-[90px] items-center">
+        <a href="/" class="nav-logo text-[1.625rem] font-normal tracking-[-0.5px] text-[var(--color-logo-venkata)] no-underline">venkata<span>srk</span></a>
       </div>
 
       <div class="nav-center" aria-hidden="true">
@@ -81,12 +81,12 @@
         </svg>
       </div>
 
-      <div class="nav-right">
-        <div class="nav-links" id="nav-links">
-          <a href="/about" class="nav-link" data-nav="about">About</a>
-          <a href="/projects" class="nav-link" data-nav="projects">Projects</a>
-          <a href="/critiques" class="nav-link" data-nav="critiques">Critiques</a>
-          <a href="/contact" class="nav-link" data-nav="contact">Contact</a>
+      <div class="nav-right relative z-[1002] flex h-[90px] items-center gap-2">
+        <div class="nav-links flex items-center gap-2 max-[960px]:fixed max-[960px]:top-0 max-[960px]:right-[-100%] max-[960px]:[&.open]:right-0 max-[960px]:z-[1002] max-[960px]:h-screen max-[960px]:w-[280px] max-[960px]:flex-col max-[960px]:items-start max-[960px]:border-l max-[960px]:border-line max-[960px]:bg-panel max-[960px]:px-6 max-[960px]:pt-[100px] gap-1" id="nav-links">
+          <a href="/about" class="nav-link relative px-4 py-2 text-sm font-medium text-subtle hover:bg-panel-hover hover:text-ink max-[960px]:w-full max-[960px]:py-4 max-[960px]:text-base" data-nav="about">About</a>
+          <a href="/projects" class="nav-link relative px-4 py-2 text-sm font-medium text-subtle hover:bg-panel-hover hover:text-ink max-[960px]:w-full max-[960px]:py-4 max-[960px]:text-base" data-nav="projects">Projects</a>
+          <a href="/critiques" class="nav-link relative px-4 py-2 text-sm font-medium text-subtle hover:bg-panel-hover hover:text-ink max-[960px]:w-full max-[960px]:py-4 max-[960px]:text-base" data-nav="critiques">Critiques</a>
+          <a href="/contact" class="nav-link relative px-4 py-2 text-sm font-medium text-subtle hover:bg-panel-hover hover:text-ink max-[960px]:w-full max-[960px]:py-4 max-[960px]:text-base" data-nav="contact">Contact</a>
 
           <div class="font-choosers-container" hidden>
             <label class="font-chooser-field">
@@ -133,7 +133,7 @@
           </div>
         </div>
 
-        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light theme">
+        <button id="theme-toggle" class="theme-toggle ml-2 flex h-10 w-10 items-center justify-center border border-control bg-panel-hover transition-all duration-150 hover:border-brand hover:bg-brand-fill hover:text-on-brand" type="button" aria-label="Switch to light theme">
           <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
             stroke-linecap="round" aria-hidden="true" focusable="false">
             <circle cx="12" cy="12" r="4"></circle>
@@ -147,7 +147,7 @@
           </svg>
         </button>
 
-        <button class="nav-hamburger" id="nav-hamburger" type="button" aria-label="Open menu" aria-controls="nav-links"
+        <button class="nav-hamburger relative z-[1005] hidden flex-col gap-[5px] p-2 max-[960px]:flex" id="nav-hamburger" type="button" aria-label="Open menu" aria-controls="nav-links"
           aria-expanded="false">
           <span></span>
           <span></span>
@@ -156,15 +156,15 @@
       </div>
     </div>
   </nav>
-  <div class="nav-overlay" id="nav-overlay"></div>
+  <div class="nav-overlay fixed inset-0 z-[999] hidden bg-black/50 [&.active]:block" id="nav-overlay"></div>
 
   <!-- Main Content -->
-  <main class="main-content" id="app"></main>
+  <main class="main-content min-h-[calc(100vh-var(--nav-height))]" id="app"></main>
 
   <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <p>Built with intention and care. © <span id="footer-year"></span> All rights reserved.</p>
+  <footer class="footer py-8 mt-12 border-t border-line text-center">
+    <div class="container mx-auto w-full max-w-[1200px] px-6 max-[460px]:px-[14px]">
+      <p class="text-sm text-subtle">Built with intention and care. © <span id="footer-year"></span> All rights reserved.</p>
     </div>
   </footer>
 

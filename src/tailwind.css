@@ -1,0 +1,19 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "./sections";
+
+@theme inline {
+  --font-heading: var(--font-family);
+  --font-body: var(--font-family-body);
+  --color-ink: var(--color-primary);
+  --color-subtle: var(--color-muted);
+  --color-brand: var(--color-accent);
+  --color-brand-fill: var(--color-accent-fill);
+  --color-brand-fill-hover: var(--color-accent-fill-hover);
+  --color-on-brand: var(--color-on-accent);
+  --color-page: var(--color-bg);
+  --color-panel: var(--color-surface);
+  --color-panel-hover: var(--color-surface-hover);
+  --color-line: var(--color-border);
+  --color-control: var(--color-control-border);
+}

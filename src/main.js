@@ -1,3 +1,4 @@
+import './generated-tailwind.css';
 import './style.css';
 import { renderHome } from './sections/home.js';
 import { renderAbout } from './sections/about.js';
@@ -196,9 +197,10 @@ function initFont() {
 
   const storedHeadingFont = localStorage.getItem(headingFontStorageKey);
   const storedBodyFont = localStorage.getItem('portfolio-font-body');
+  const fontControlsVisible = !!headingFontChooser && !headingFontChooser.closest('[hidden]');
 
   // Heading Font
-  if (storedHeadingFont) {
+  if (fontControlsVisible && storedHeadingFont) {
     document.documentElement.style.setProperty('--font-family', storedHeadingFont);
     if (headingFontChooser) headingFontChooser.value = storedHeadingFont;
   }
@@ -212,7 +214,7 @@ function initFont() {
   }
 
   // Body Font
-  if (storedBodyFont) {
+  if (fontControlsVisible && storedBodyFont) {
     document.documentElement.style.setProperty('--font-family-body', storedBodyFont);
     if (bodyFontChooser) bodyFontChooser.value = storedBodyFont;
   }
