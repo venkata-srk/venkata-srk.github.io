@@ -1249,6 +1249,36 @@ footer {
   font-size: var(--font-size-sm);
 }
 
+.critique-evidence-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.critique-evidence-gallery .critique-evidence {
+  min-width: 0;
+  margin: 0;
+}
+
+.critique-evidence-gallery a {
+  display: block;
+  overflow: hidden;
+}
+
+.critique-evidence-gallery img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  object-position: top;
+}
+
+@media (max-width: 600px) {
+  .critique-evidence-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
 .critique-desc {
   color: var(--color-muted);
 }
@@ -1275,6 +1305,19 @@ footer {
 
 .critique-desc p {
   margin-bottom: var(--space-sm);
+}
+
+.critique-desc .critique-step {
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-sm);
+}
+
+.critique-desc .critique-evidence-gallery + .critique-step {
+  margin-top: 0;
+}
+
+.critique-step-number {
+  color: var(--color-accent);
 }
 
 /* Keep the pre-Fluent layout compatible with the controls added since then. */

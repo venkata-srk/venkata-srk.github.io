@@ -74,6 +74,14 @@ export function renderAbout(container) {
 
             <div class="resume-section animate-on-scroll mt-16">
               <h3 class="mb-6 border-b border-line pb-2 font-heading text-2xl">Experience</h3>
+
+              <div class="resume-item mb-6">
+                <div class="mb-1 flex items-baseline justify-between">
+                  <h4 class="text-lg font-medium">Founder</h4>
+                  <span class="text-sm text-subtle">January 2026 — Present</span>
+                </div>
+                <p class="mb-2 font-medium text-brand">CosmoMelon Labs</p>
+              </div>
               
               <div class="resume-item mb-6">
                 <div class="mb-1 flex items-baseline justify-between">
@@ -153,12 +161,42 @@ export function renderAbout(container) {
               <ul class="certifications-list grid gap-6">
                 <li class="certification-item">
                   <div class="certification-item-header mb-1 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-                    <h4>Introduction to Model Context Protocol</h4>
-                    <span>Issued June 2026</span>
+                    <h4>Certified Scrum Product Owner (CSPO)</h4>
+                    <span>Issued December 2026</span>
                   </div>
-                  <p>Anthropic</p>
+                  <p>Scrum Alliance</p>
                   <div class="certification-links flex flex-wrap gap-2">
-                    <a href="https://verify.skilljar.com/c/mzixmmsyufgw" target="_blank" rel="noopener noreferrer">View credential →</a>
+                    <a href="https://app.badgecert.com/public/badges/b7327pgw" target="_blank" rel="noopener noreferrer">View credential →</a>
+                  </div>
+                </li>
+                <li class="certification-item">
+                  <div class="certification-item-header mb-1 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                    <h4>Newcomer Employment and Entrepreneurship Skills Hub (NEESH)</h4>
+                    <span>Issued December 2026</span>
+                  </div>
+                  <p>Diversity Institute, TMU</p>
+                  <div class="certification-links flex flex-wrap gap-2">
+                    <a href="https://certificate.bcdiploma.com/check/05154BD5EEE15755250179370A09F1159951CD9313DCA28F260A096D36E16D78a3d1bVE5UkFLRUNkU1p3b21sNW1VK0VKZFIzNW5UMm42dFAyajRNZklxQ0FReEVp" target="_blank" rel="noopener noreferrer">View credential →</a>
+                  </div>
+                </li>
+                <li class="certification-item">
+                  <div class="certification-item-header mb-1 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                    <h4>Microsoft Certified: Azure Fundamentals (AZ-900)</h4>
+                    <span>Issued November 2026</span>
+                  </div>
+                  <p>Microsoft</p>
+                  <div class="certification-links flex flex-wrap gap-2">
+                    <a href="https://www.credly.com/badges/60a9d7f6-97f4-4e3f-847e-9a8d509aca8a/public_url" target="_blank" rel="noopener noreferrer">View credential →</a>
+                  </div>
+                </li>
+                <li class="certification-item">
+                  <div class="certification-item-header mb-1 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                    <h4>Digital Accessibility Fundamentals</h4>
+                    <span>Issued September 2026</span>
+                  </div>
+                  <p>Intopia</p>
+                  <div class="certification-links flex flex-wrap gap-2">
+                    <a href="https://www.credly.com/badges/d3bb463a-1dce-4ecb-80b6-05b8ed8c8210" target="_blank" rel="noopener noreferrer">View credential →</a>
                   </div>
                 </li>
                 <li class="certification-item">
@@ -184,12 +222,12 @@ export function renderAbout(container) {
                 </li>
                 <li class="certification-item">
                   <div class="certification-item-header mb-1 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-                    <h4>Digital Accessibility Fundamentals</h4>
-                    <span>Issued September 2026</span>
+                    <h4>Introduction to Model Context Protocol</h4>
+                    <span>Issued June 2026</span>
                   </div>
-                  <p>Intopia</p>
+                  <p>Anthropic</p>
                   <div class="certification-links flex flex-wrap gap-2">
-                    <a href="https://www.credly.com/badges/d3bb463a-1dce-4ecb-80b6-05b8ed8c8210" target="_blank" rel="noopener noreferrer">View credential →</a>
+                    <a href="https://verify.skilljar.com/c/mzixmmsyufgw" target="_blank" rel="noopener noreferrer">View credential →</a>
                   </div>
                 </li>
                 <li class="certification-item">
