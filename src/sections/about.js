@@ -77,7 +77,7 @@ export function renderAbout(container) {
 
               <div class="resume-item mb-6">
                 <div class="mb-1 flex items-baseline justify-between">
-                  <h4 class="text-lg font-medium">Founder</h4>
+                  <h4 class="text-lg font-medium">Technology &amp; Product Consultant</h4>
                   <span class="text-sm text-subtle">January 2026 — Present</span>
                 </div>
                 <p class="mb-2 font-medium text-brand">CosmoMelon Labs</p>
