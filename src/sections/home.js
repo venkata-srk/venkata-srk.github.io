@@ -3,7 +3,9 @@ import critiquesData from '../data/critiques.json';
 
 export function renderHome(container) {
   const featuredProjects = projectsData.filter(p => p.featured).slice(0, 3);
-  const featuredCritique = critiquesData[0];
+  const featuredCritique = critiquesData.find(
+    critique => critique.id === 'amex-credit-balance-refund-authentication-workflow-gap'
+  );
 
   container.innerHTML = `
     <!-- Hero Section -->
