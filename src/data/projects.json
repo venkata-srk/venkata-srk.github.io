@@ -1,5 +1,25 @@
 [
   {
+    "id": "mapiton",
+    "title": "MapItON",
+    "description": "An interactive map for exploring Ontario fire stations, public libraries, DriveTest centres, and ServiceOntario locations in one place.",
+    "category": "Civic Data & Mapping",
+    "overview": [
+      "MapItON is an independent portfolio app that brings several types of Ontario public places into one map-based experience. Its current documented build covers more than 1,400 locations across four categories.",
+      "The project assembles and checks public location data from municipal, regional, and provincial sources. Its fire-station coverage register distinguishes reviewed municipalities from those still awaiting review, and the app identifies approximate or address-based map pins where relevant.",
+      "Built with React, TypeScript, Vite, Tailwind CSS, Mapbox GL JS, and the Ontario Design System React package, the site runs without a backend. It follows Ontario design guidance while maintaining its own identity and does not claim government affiliation."
+    ],
+    "highlights": [
+      "Brings fire stations, libraries, DriveTest centres, and ServiceOntario locations into one interactive map.",
+      "Tracks reviewed data sources and coverage limits as the location inventory expands.",
+      "Communicates coordinate precision and known pin limitations instead of presenting every location as equally exact.",
+      "Uses Ontario Design System components and guidance for controls, focus states, typography, and spacing."
+    ],
+    "liveUrl": "https://mapiton.github.io/",
+    "githubUrl": "https://github.com/MapItON/MapItON.github.io",
+    "featured": false
+  },
+  {
     "id": "torontoxp",
     "title": "TorontoXP Sports Activity Finder",
     "description": "A progressive web app that helps Toronto residents find free and affordable drop-in sports activities across City of Toronto community centres, all in one place.",
